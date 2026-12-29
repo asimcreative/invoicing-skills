@@ -1,0 +1,16 @@
+{
+  "name": "invoicing-skills",
+  "description": "Freelancers and small businesses who want clear invoices, fair terms and paid receivables. 18 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "invoicing-skills",
+      "source": "./",
+      "description": "Freelancers and small businesses who want clear invoices, fair terms and paid receivables. 18 skills.",
+      "category": "productivity"
+    }
+  ]
+}
