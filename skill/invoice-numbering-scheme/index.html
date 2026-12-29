@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice Numbering Scheme: free agent skill | Invoicing Skills</title>
+<meta name="description" content="Sets up an invoice numbering scheme that stays unique, sequential and easy to audit, with prefixes, yearly resets, separate series for credit notes and a...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/invoicing-skills/skill/invoice-numbering-scheme/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Invoicing Skills">
+<meta property="og:title" content="Invoice Numbering Scheme: free agent skill | Invoicing Skills">
+<meta property="og:description" content="Sets up an invoice numbering scheme that stays unique, sequential and easy to audit, with prefixes, yearly resets, separate series for credit notes and a plan for gaps, voided numbers and moving to...">
+<meta property="og:url" content="https://asimcreative.github.io/invoicing-skills/skill/invoice-numbering-scheme/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4e5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/invoicing-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Invoice Numbering Scheme","name":"Invoice Numbering Scheme","description":"Sets up an invoice numbering scheme that stays unique, sequential and easy to audit, with prefixes, yearly resets, separate series for credit notes and a plan for gaps, voided numbers and moving to new software. Use when someone asks \"how should I number my invoices\", \"invoice number format\", \"can I restart invoice numbers each year\", \"I skipped an invoice number\", or is moving invoices between tools.","url":"https://asimcreative.github.io/invoicing-skills/skill/invoice-numbering-scheme/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"invoice numbering scheme, invoicing, invoice, accounts-receivable, payment-terms, payment-reminders","isPartOf":{"@type":"CreativeWork","name":"Invoicing Skills","url":"https://asimcreative.github.io/invoicing-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/invoicing-skills/skill/invoice-numbering-scheme/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Invoicing Skills","item":"https://asimcreative.github.io/invoicing-skills/"},{"@type":"ListItem","position":2,"name":"Invoice Numbering Scheme","item":"https://asimcreative.github.io/invoicing-skills/skill/invoice-numbering-scheme/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Invoicing Skills</a> / Invoice Numbering Scheme</nav>
+<h1>Invoice Numbering Scheme</h1>
+<p>Sets up an invoice numbering scheme that stays unique, sequential and easy to audit, with prefixes, yearly resets, separate series for credit notes and a plan for gaps, voided numbers and moving to new software. Use when someone asks &quot;how should I number my invoices&quot;, &quot;invoice number format&quot;, &quot;can I restart invoice numbers each year&quot;, &quot;I skipped an invoice number&quot;, or is moving invoices between tools.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/invoicing-skills/blob/main/skills/invoice-numbering-scheme/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 18 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and process. They are not legal, tax or accounting advice. Invoice, tax and debt recovery rules differ by country and change over time, so check the official source and confirm with a qualified accountant or lawyer where it matters.</p>
+<div class="layout">
+<article class="skill">
+<p>The invoice number is the key every other record hangs on: the payment reference, the client's approval workflow, the books and a tax audit. A good scheme is boring. Each number is used once, they run in order, and anyone can find the document behind any number. This skill designs that scheme and fixes the usual messes.</p>
+<h2 id="what-the-rules-usually-require">What the rules usually require</h2>
+<p>Many tax authorities expect invoice numbers to be unique and to follow a sequence, and some say how series may be split. The details are national. Before setting a scheme, ask the user which country they invoice from and tell them to check the tax authority's invoicing guidance. Do not state a national rule from memory.</p>
+<p>Things that hold almost everywhere as good practice:</p>
+<ul><li>One number, one document, forever. Never reuse a number, even for a cancelled invoice.</li><li>No silent gaps. If a number is skipped or voided, record why.</li><li>Credit notes get their own numbers, usually in their own series.</li><li>The number on the invoice, in the books and in the payment reference are the same string.</li></ul>
+<h2 id="choose-a-format">Choose a format</h2>
+<pre><code class="language-text">INV-2026-0042        prefix, year, running number within the year
+2026-0042            year and running number, no prefix
+A-0042 / B-0017      separate series per business line or entity, if local rules allow
+CN-2026-0003         credit note series</code></pre>
+<p>Decide these points with the user:</p>
+<ol><li><strong>Prefix.</strong> Short and fixed. A prefix helps tell invoices from quotes (<code>Q-</code>) and credit notes (<code>CN-</code>).</li><li><strong>Year reset or not.</strong> Resetting each year keeps numbers short. Not resetting is simpler. If resetting, the year must be part of the number so <code>0001</code> never repeats.</li><li><strong>Padding.</strong> Four digits covers most small businesses for a year; pick a width that will not overflow.</li><li><strong>Series.</strong> Use more than one series only for a real reason, such as two legal entities or two shop locations. Every extra series is another sequence to keep unbroken.</li><li><strong>Client codes in the number.</strong> Avoid them. Clients change names, and the number then carries wrong data. Keep the client in its own field.</li></ol>
+<h2 id="traps">Traps</h2>
+<ul><li><strong>Starting at 0001 looks new.</strong> Some sellers start higher. That is fine for a fresh series, but do not jump numbers mid-series to look bigger; it creates unexplained gaps.</li><li><strong>Drafts that take numbers.</strong> Some tools assign the number when a draft is created. Deleted drafts then leave holes. Prefer tools that number on issue, or void rather than delete.</li><li><strong>Two people issuing at once.</strong> With a spreadsheet, two people can take the same number. Use one owner of the sequence or software that locks it.</li><li><strong>Quotes turned into invoices.</strong> The invoice needs an invoice number, not the quote number. Put the quote number in the reference field.</li><li><strong>Re-issuing after a mistake.</strong> A corrected invoice gets a credit note against the old number and a new invoice number. Do not issue &quot;INV-0042 v2&quot; unless local rules accept it.</li></ul>
+<h2 id="moving-to-new-software">Moving to new software</h2>
+<ol><li>Export every issued invoice and credit note from the old tool with numbers, dates, clients and totals.</li><li>Note the last number used in each series.</li><li>Set the new tool to continue from the next number, or start a new series with a new prefix and record the switch date.</li><li>Keep the old records readable for as long as local record-keeping rules require. Ask the user to check that period.</li><li>Test with one invoice before issuing in bulk.</li></ol>
+<h2 id="fixing-a-gap-that-already-happened">Fixing a gap that already happened</h2>
+<p>Ask the user to list the missing numbers. For each one, find out what happened: draft deleted, invoice voided before sending, or issued and lost. Write a short note in the records: the number, the date, the reason and who confirmed it. If an issued invoice is missing, find the copy from the sent email or the client. Do not fill old gaps by issuing new invoices with old numbers and old dates.</p>
+<h2 id="check-the-result">Check the result</h2>
+<p>Sort all issued documents by number. Each series should run with no repeats, and every gap should have a note. Confirm with the user before the agent changes numbering settings in any invoicing tool, because the change affects every future invoice.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/invoicing-skills --skill invoice-numbering-scheme</code></pre><p>Or copy the <code>skills/invoice-numbering-scheme</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#what-the-rules-usually-require">What the rules usually require</a></li><li><a href="#choose-a-format">Choose a format</a></li><li><a href="#traps">Traps</a></li><li><a href="#moving-to-new-software">Moving to new software</a></li><li><a href="#fixing-a-gap-that-already-happened">Fixing a gap that already happened</a></li><li><a href="#check-the-result">Check the result</a></li></ul></div>
+<div class="box"><h2>More Invoicing Skills</h2><ul><li><a href="../bad-debt-write-off/">Bad Debt Write-Off</a></li><li><a href="../client-credit-check/">Client Credit Check</a></li><li><a href="../credit-note-corrections/">Credit Note Corrections</a></li><li><a href="../customer-payment-matching/">Customer Payment Matching</a></li><li><a href="../foreign-currency-invoicing/">Foreign Currency Invoicing</a></li><li><a href="../invoice-dispute-resolution/">Invoice Dispute Resolution</a></li><li><a href="../invoice-tax-lines-check/">Invoice Tax Lines Check</a></li><li><a href="../invoice-writer/">Invoice Writer</a></li><li><a href="../milestone-deposit-billing/">Milestone and Deposit Billing</a></li><li><a href="../overdue-invoice-escalation/">Overdue Invoice Escalation</a></li><li><a href="../payment-redirection-fraud-check/">Payment Redirection Fraud Check</a></li><li><a href="../payment-reminder-sequence/">Payment Reminder Sequence</a></li><li><a href="../payment-terms-chooser/">Payment Terms Chooser</a></li><li><a href="../receivables-aging-report/">Receivables Aging Report</a></li><li><a href="../retainer-recurring-invoicing/">Retainer and Recurring Invoicing</a></li><li><a href="../statement-of-account/">Statement of Account</a></li><li><a href="../supplier-setup-for-large-clients/">Supplier Setup for Large Clients</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://github.com/asimcreative/web-dev-skills">web-dev-skills</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

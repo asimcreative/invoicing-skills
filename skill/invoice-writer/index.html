@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice Writer: free agent skill | Invoicing Skills</title>
+<meta name="description" content="Builds a clear, complete invoice from the job details, with the right seller and buyer details, a unique number, dates, line items a client can check, tax...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/invoicing-skills/skill/invoice-writer/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Invoicing Skills">
+<meta property="og:title" content="Invoice Writer: free agent skill | Invoicing Skills">
+<meta property="og:description" content="Builds a clear, complete invoice from the job details, with the right seller and buyer details, a unique number, dates, line items a client can check, tax shown correctly and payment instructions...">
+<meta property="og:url" content="https://asimcreative.github.io/invoicing-skills/skill/invoice-writer/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4e5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/invoicing-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Invoice Writer","name":"Invoice Writer","description":"Builds a clear, complete invoice from the job details, with the right seller and buyer details, a unique number, dates, line items a client can check, tax shown correctly and payment instructions that leave no room for doubt. Use when someone says \"make an invoice\", \"invoice template\", \"what should an invoice include\", \"bill my client\", \"create a bill for this job\" or pastes work details and wants an invoice ready to send.","url":"https://asimcreative.github.io/invoicing-skills/skill/invoice-writer/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"invoice writer, invoicing, invoice, accounts-receivable, payment-terms, payment-reminders","isPartOf":{"@type":"CreativeWork","name":"Invoicing Skills","url":"https://asimcreative.github.io/invoicing-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/invoicing-skills/skill/invoice-writer/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Invoicing Skills","item":"https://asimcreative.github.io/invoicing-skills/"},{"@type":"ListItem","position":2,"name":"Invoice Writer","item":"https://asimcreative.github.io/invoicing-skills/skill/invoice-writer/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Invoicing Skills</a> / Invoice Writer</nav>
+<h1>Invoice Writer</h1>
+<p>Builds a clear, complete invoice from the job details, with the right seller and buyer details, a unique number, dates, line items a client can check, tax shown correctly and payment instructions that leave no room for doubt. Use when someone says &quot;make an invoice&quot;, &quot;invoice template&quot;, &quot;what should an invoice include&quot;, &quot;bill my client&quot;, &quot;create a bill for this job&quot; or pastes work details and wants an invoice ready to send.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/invoicing-skills/blob/main/skills/invoice-writer/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 18 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and process. They are not legal, tax or accounting advice. Invoice, tax and debt recovery rules differ by country and change over time, so check the official source and confirm with a qualified accountant or lawyer where it matters.</p>
+<div class="layout">
+<article class="skill">
+<p>An invoice is a request for money and, in many countries, a tax record. A clear one gets paid faster because the person who approves it can check every line without writing back. This skill turns the job details into an invoice that a client's accounts team can approve on first read. The agent drafts the invoice. It does not send it, and it does not decide tax treatment on its own.</p>
+<h2 id="find-out-first">Find out first</h2>
+<p>Ask for anything missing. Guessing a field is how invoices bounce back from accounts departments.</p>
+<ul><li><strong>Seller:</strong> legal or trading name, address, contact email, and any registration or tax number the seller holds.</li><li><strong>Buyer:</strong> the legal name of the paying company (not just the contact person), billing address, and any tax number they gave. Ask if the client gave a purchase order (PO) number or a supplier reference.</li><li><strong>Work:</strong> what was delivered, quantities, unit prices, and the period or date of supply.</li><li><strong>Agreement:</strong> the quote, contract or email that set the price and the payment terms. The invoice should match it.</li><li><strong>Tax:</strong> whether the seller is registered for sales tax, VAT or GST, and where both parties are. If unsure, use the invoice-tax-lines-check skill before finishing.</li><li><strong>Payment:</strong> how the seller wants to be paid, and the currency.</li><li><strong>Country of the seller:</strong> invoice content rules are set by local law and tax authorities, and they differ. Tell the user to check the official tax authority guidance for their country.</li></ul>
+<h2 id="the-fields-top-to-bottom">The fields, top to bottom</h2>
+<pre><code class="language-text">INVOICE                                   (or &quot;TAX INVOICE&quot; where local rules require it)
+Invoice number:     INV-2026-0042
+Invoice date:       the date it is issued
+Supply date:        when the work was done or goods delivered, if different
+Due date:           a real date, not only &quot;Net 30&quot;
+PO / reference:     the client's number, exactly as they gave it
+
+From:               seller name, address, email, tax or registration number
+Bill to:            client legal name, billing address, tax number if given
+Attention:          the person or team who approves it
+
+Line items:         description | qty | unit | unit price | line total
+Subtotal
+Discount            (if any, shown as its own line)
+Tax                 rate and amount per rate, or the wording for no tax
+Total due           with the currency code, for example USD or EUR
+
+Payment details:    method, account name, account details, reference to quote
+Terms:              short payment terms and any late payment clause agreed in the contract
+Notes:              thank you line, contact for questions</code></pre>
+<h2 id="writing-line-items-people-can-approve">Writing line items people can approve</h2>
+<ul><li>Describe the outcome, not only the activity. &quot;Homepage redesign, 3 rounds of revisions, delivered 12 March&quot; beats &quot;Design work&quot;.</li><li>Use the same names the quote or contract used. An approver compares the two side by side.</li><li>Show quantity and rate for time-based work: &quot;18.5 hours at 40.00&quot;. Round the way the contract says, and keep the same rounding on every invoice.</li><li>Put expenses on separate lines. If the contract says expenses are passed through at cost, attach receipts.</li><li>One invoice per PO when the client uses POs. Mixing two POs on one invoice often stalls payment.</li><li>Keep the total in one currency. Do not mix currencies on one invoice.</li></ul>
+<h2 id="worked-example">Worked example</h2>
+<p>Hypothetical numbers. Contract: logo design for a fixed 600, plus brand guide at 35 per hour, payment in 14 days, seller not registered for sales tax.</p>
+<pre><code class="language-text">Invoice number: INV-2026-0042      Invoice date: 3 March 2026      Due date: 17 March 2026
+PO: 7781-A
+
+1  Logo design, final files in SVG and PNG (fixed fee per quote Q-118)   1  x 600.00 =  600.00
+2  Brand guide, 12 pages, delivered 28 Feb                                8 h x 35.00 =  280.00
+                                                                         Subtotal      880.00
+                                                                         Tax           0.00 (seller not registered for sales tax)
+                                                                         Total due     880.00 USD
+Pay by bank transfer to: account name, account number, bank. Reference: INV-2026-0042</code></pre>
+<p>The wording for &quot;no tax charged&quot; is not free text in every country. Some require a set phrase or a legal reference. Ask the user to check theirs.</p>
+<h2 id="common-mistakes">Common mistakes</h2>
+<ul><li>Billing the contact person instead of the company that pays. Some clients reject invoices with the wrong entity name.</li><li>No due date, or &quot;due upon receipt&quot; when the contract says otherwise.</li><li>Reusing an invoice number, or editing an invoice after sending it. Use the credit-note-corrections skill to fix a sent invoice.</li><li>Bank details in an image only. Accounts teams copy and paste; give them text.</li><li>Missing the PO number. Many large companies cannot pay an invoice without it.</li><li>Totals that do not add up after rounding. Recalculate every line and the total before handing it over.</li></ul>
+<h2 id="before-handing-it-over">Before handing it over</h2>
+<p>Check that every line total equals quantity times price, the subtotal equals the sum, tax is computed on the right base, and the total matches what the contract leads the client to expect. Read the invoice once as the client's approver would. Then give the draft to the user and ask them to confirm the details and tax wording before anything is sent. Sending is the user's action, or the agent's only after an explicit OK.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/invoicing-skills --skill invoice-writer</code></pre><p>Or copy the <code>skills/invoice-writer</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#find-out-first">Find out first</a></li><li><a href="#the-fields-top-to-bottom">The fields, top to bottom</a></li><li><a href="#writing-line-items-people-can-approve">Writing line items people can approve</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#common-mistakes">Common mistakes</a></li><li><a href="#before-handing-it-over">Before handing it over</a></li></ul></div>
+<div class="box"><h2>More Invoicing Skills</h2><ul><li><a href="../bad-debt-write-off/">Bad Debt Write-Off</a></li><li><a href="../client-credit-check/">Client Credit Check</a></li><li><a href="../credit-note-corrections/">Credit Note Corrections</a></li><li><a href="../customer-payment-matching/">Customer Payment Matching</a></li><li><a href="../foreign-currency-invoicing/">Foreign Currency Invoicing</a></li><li><a href="../invoice-dispute-resolution/">Invoice Dispute Resolution</a></li><li><a href="../invoice-numbering-scheme/">Invoice Numbering Scheme</a></li><li><a href="../invoice-tax-lines-check/">Invoice Tax Lines Check</a></li><li><a href="../milestone-deposit-billing/">Milestone and Deposit Billing</a></li><li><a href="../overdue-invoice-escalation/">Overdue Invoice Escalation</a></li><li><a href="../payment-redirection-fraud-check/">Payment Redirection Fraud Check</a></li><li><a href="../payment-reminder-sequence/">Payment Reminder Sequence</a></li><li><a href="../payment-terms-chooser/">Payment Terms Chooser</a></li><li><a href="../receivables-aging-report/">Receivables Aging Report</a></li><li><a href="../retainer-recurring-invoicing/">Retainer and Recurring Invoicing</a></li><li><a href="../statement-of-account/">Statement of Account</a></li><li><a href="../supplier-setup-for-large-clients/">Supplier Setup for Large Clients</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://github.com/asimcreative/web-dev-skills">web-dev-skills</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

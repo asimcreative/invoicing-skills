@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credit Note Corrections: free agent skill | Invoicing Skills</title>
+<meta name="description" content="Fixes an invoice that was already sent, using a credit note and, where needed, a new invoice, so the numbers, tax and books stay consistent. Covers wrong...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/invoicing-skills/skill/credit-note-corrections/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Invoicing Skills">
+<meta property="og:title" content="Credit Note Corrections: free agent skill | Invoicing Skills">
+<meta property="og:description" content="Fixes an invoice that was already sent, using a credit note and, where needed, a new invoice, so the numbers, tax and books stay consistent. Covers wrong amounts, wrong client details, cancelled...">
+<meta property="og:url" content="https://asimcreative.github.io/invoicing-skills/skill/credit-note-corrections/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4e5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/invoicing-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Credit Note Corrections","name":"Credit Note Corrections","description":"Fixes an invoice that was already sent, using a credit note and, where needed, a new invoice, so the numbers, tax and books stay consistent. Covers wrong amounts, wrong client details, cancelled work, refunds, discounts after the fact and duplicate invoices. Use when someone says \"I sent the wrong invoice\", \"how do I cancel an invoice\", \"credit note\", \"client was overcharged\", \"need to change an invoice I already sent\" or \"duplicate invoice\".","url":"https://asimcreative.github.io/invoicing-skills/skill/credit-note-corrections/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"credit note corrections, invoicing, invoice, accounts-receivable, payment-terms, payment-reminders","isPartOf":{"@type":"CreativeWork","name":"Invoicing Skills","url":"https://asimcreative.github.io/invoicing-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/invoicing-skills/skill/credit-note-corrections/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Invoicing Skills","item":"https://asimcreative.github.io/invoicing-skills/"},{"@type":"ListItem","position":2,"name":"Credit Note Corrections","item":"https://asimcreative.github.io/invoicing-skills/skill/credit-note-corrections/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Invoicing Skills</a> / Credit Note Corrections</nav>
+<h1>Credit Note Corrections</h1>
+<p>Fixes an invoice that was already sent, using a credit note and, where needed, a new invoice, so the numbers, tax and books stay consistent. Covers wrong amounts, wrong client details, cancelled work, refunds, discounts after the fact and duplicate invoices. Use when someone says &quot;I sent the wrong invoice&quot;, &quot;how do I cancel an invoice&quot;, &quot;credit note&quot;, &quot;client was overcharged&quot;, &quot;need to change an invoice I already sent&quot; or &quot;duplicate invoice&quot;.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/invoicing-skills/blob/main/skills/credit-note-corrections/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 18 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and process. They are not legal, tax or accounting advice. Invoice, tax and debt recovery rules differ by country and change over time, so check the official source and confirm with a qualified accountant or lawyer where it matters.</p>
+<div class="layout">
+<article class="skill">
+<p>Once an invoice has been issued, the safe rule is: do not edit it and do not delete it. Many tax systems treat an issued invoice as a record, and the client may already have booked it. A credit note reverses all or part of it with its own number and date, and a new invoice replaces it if needed. Both sides then have a paper trail that adds up. Local rules on corrections differ, so the user should check their tax authority's guidance or ask their accountant.</p>
+<h2 id="first-classify-the-mistake">First, classify the mistake</h2>
+<div class="table"><table><thead><tr><th>Situation</th><th>Usual fix</th></tr></thead><tbody><tr><td>Invoice not yet sent or issued</td><td>Edit or void the draft; no credit note needed</td></tr><tr><td>Wrong amount, too high</td><td>Partial credit note for the difference, or full credit and reissue</td></tr><tr><td>Wrong amount, too low</td><td>A new invoice for the difference, referencing the original</td></tr><tr><td>Wrong client entity or tax number</td><td>Full credit note, then a new invoice to the right entity</td></tr><tr><td>Typo in a description, amounts right</td><td>Ask the user and accountant; some places allow a correcting note, others want credit and reissue</td></tr><tr><td>Work cancelled or goods returned</td><td>Credit note for the cancelled part</td></tr><tr><td>Discount agreed after invoicing</td><td>Credit note for the discount amount</td></tr><tr><td>Same invoice sent twice with two numbers</td><td>Credit note for the duplicate</td></tr></tbody></table></div>
+<p>&quot;Issued&quot; depends on the user's tool and local rules. A draft saved but never sent is usually not issued; ask if unsure.</p>
+<h2 id="what-a-credit-note-contains">What a credit note contains</h2>
+<pre><code class="language-text">CREDIT NOTE                 CN-2026-0003
+Date:                       date issued
+Original invoice:           INV-2026-0042, dated 3 March 2026
+Reason:                     &quot;Brand guide billed at 8 hours; agreed 6 hours&quot;
+From / To:                  same seller and buyer details as the original
+Lines credited:             description | qty | unit price | amount
+Tax credited:               the tax on the credited lines at the original rate
+Total credited:             amount and currency, shown as a credit</code></pre>
+<p>The credit note mirrors the original: same currency, same tax rate as the original lines, same buyer. If the original was in a foreign currency, use the rate rules the user's accountant gives; do not pick a rate by guesswork.</p>
+<h2 id="worked-example">Worked example</h2>
+<p>Hypothetical. INV-2026-0042 billed 8 hours at 35 = 280, but the agreed figure was 6 hours.</p>
+<pre><code class="language-text">CN-2026-0003 against INV-2026-0042
+Brand guide, hours billed above agreement    2 h x 35.00 = 70.00 credit
+Total credited 70.00 USD
+
+Client position: 880.00 invoiced - 70.00 credited = 810.00 due</code></pre>
+<p>If the client has not paid, they pay 810 against the original invoice. If they already paid 880, the 70 is either refunded or held as credit against the next invoice. Ask the user and the client which.</p>
+<h2 id="telling-the-client">Telling the client</h2>
+<p>Keep it short and take ownership. Hypothetical draft for the user to approve:</p>
+<pre><code class="language-text">Subject: Correction to invoice INV-2026-0042
+
+Hi Sana,
+I billed 8 hours for the brand guide on INV-2026-0042; we agreed 6. I have attached credit note CN-2026-0003 for 70.00. The amount due is now 810.00, with the same due date.
+Sorry for the extra step.</code></pre>
+<p>Send nothing without the user's OK. If a refund is needed, the user makes it; the agent never moves money.</p>
+<h2 id="traps">Traps</h2>
+<ul><li>Deleting the original from the invoicing tool. It breaks the number sequence and the audit trail.</li><li>Issuing a &quot;revised invoice&quot; with the same number. Two documents with one number confuse both sets of books.</li><li>A credit note with no link to the original invoice.</li><li>Crediting tax at today's rate instead of the original rate, if the rate changed between the two dates.</li><li>Forgetting that the client's payment may be on its way. Check before reissuing so the client does not pay twice.</li></ul>
+<h2 id="check-the-result">Check the result</h2>
+<p>After the correction, the original invoice, credit note and any new invoice should net to exactly what the client owes. Update the receivables list and confirm the balance with the user before writing to the client.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/invoicing-skills --skill credit-note-corrections</code></pre><p>Or copy the <code>skills/credit-note-corrections</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#first-classify-the-mistake">First, classify the mistake</a></li><li><a href="#what-a-credit-note-contains">What a credit note contains</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#telling-the-client">Telling the client</a></li><li><a href="#traps">Traps</a></li><li><a href="#check-the-result">Check the result</a></li></ul></div>
+<div class="box"><h2>More Invoicing Skills</h2><ul><li><a href="../bad-debt-write-off/">Bad Debt Write-Off</a></li><li><a href="../client-credit-check/">Client Credit Check</a></li><li><a href="../customer-payment-matching/">Customer Payment Matching</a></li><li><a href="../foreign-currency-invoicing/">Foreign Currency Invoicing</a></li><li><a href="../invoice-dispute-resolution/">Invoice Dispute Resolution</a></li><li><a href="../invoice-numbering-scheme/">Invoice Numbering Scheme</a></li><li><a href="../invoice-tax-lines-check/">Invoice Tax Lines Check</a></li><li><a href="../invoice-writer/">Invoice Writer</a></li><li><a href="../milestone-deposit-billing/">Milestone and Deposit Billing</a></li><li><a href="../overdue-invoice-escalation/">Overdue Invoice Escalation</a></li><li><a href="../payment-redirection-fraud-check/">Payment Redirection Fraud Check</a></li><li><a href="../payment-reminder-sequence/">Payment Reminder Sequence</a></li><li><a href="../payment-terms-chooser/">Payment Terms Chooser</a></li><li><a href="../receivables-aging-report/">Receivables Aging Report</a></li><li><a href="../retainer-recurring-invoicing/">Retainer and Recurring Invoicing</a></li><li><a href="../statement-of-account/">Statement of Account</a></li><li><a href="../supplier-setup-for-large-clients/">Supplier Setup for Large Clients</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://github.com/asimcreative/web-dev-skills">web-dev-skills</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Payment Matching: free agent skill | Invoicing Skills</title>
+<meta name="description" content="Matches money received from clients to the invoices it pays, including partial payments, one payment covering several invoices, overpayments, short payments,...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/invoicing-skills/skill/customer-payment-matching/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Invoicing Skills">
+<meta property="og:title" content="Customer Payment Matching: free agent skill | Invoicing Skills">
+<meta property="og:description" content="Matches money received from clients to the invoices it pays, including partial payments, one payment covering several invoices, overpayments, short payments, payments with no reference and payments...">
+<meta property="og:url" content="https://asimcreative.github.io/invoicing-skills/skill/customer-payment-matching/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4e5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/invoicing-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Customer Payment Matching","name":"Customer Payment Matching","description":"Matches money received from clients to the invoices it pays, including partial payments, one payment covering several invoices, overpayments, short payments, payments with no reference and payments from a different company name. Use when someone asks \"which invoice is this payment for\", \"match payments to invoices\", \"client paid a different amount\", \"unidentified payment\", \"apply payment to invoice\" or \"reconcile receivables with the bank\".","url":"https://asimcreative.github.io/invoicing-skills/skill/customer-payment-matching/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"customer payment matching, invoicing, invoice, accounts-receivable, payment-terms, payment-reminders","isPartOf":{"@type":"CreativeWork","name":"Invoicing Skills","url":"https://asimcreative.github.io/invoicing-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/invoicing-skills/skill/customer-payment-matching/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Invoicing Skills","item":"https://asimcreative.github.io/invoicing-skills/"},{"@type":"ListItem","position":2,"name":"Customer Payment Matching","item":"https://asimcreative.github.io/invoicing-skills/skill/customer-payment-matching/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Invoicing Skills</a> / Customer Payment Matching</nav>
+<h1>Customer Payment Matching</h1>
+<p>Matches money received from clients to the invoices it pays, including partial payments, one payment covering several invoices, overpayments, short payments, payments with no reference and payments from a different company name. Use when someone asks &quot;which invoice is this payment for&quot;, &quot;match payments to invoices&quot;, &quot;client paid a different amount&quot;, &quot;unidentified payment&quot;, &quot;apply payment to invoice&quot; or &quot;reconcile receivables with the bank&quot;.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/invoicing-skills/blob/main/skills/customer-payment-matching/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 18 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and process. They are not legal, tax or accounting advice. Invoice, tax and debt recovery rules differ by country and change over time, so check the official source and confirm with a qualified accountant or lawyer where it matters.</p>
+<div class="layout">
+<article class="skill">
+<p>Every unmatched payment creates two problems: an invoice that looks unpaid, and money in the bank nobody can explain. Matching them carefully stops wrong reminders, keeps the receivables list true, and gives the accountant clean books. This skill works through a batch of receipts and applies each one to the right invoice, or flags it for the user.</p>
+<h2 id="inputs">Inputs</h2>
+<ul><li>The bank statement or payment platform export for the period: date, amount, currency, payer name, reference text.</li><li>The open invoices list: number, client, total, open balance, currency, due date.</li><li>Any remittance advice emails from clients. These often say exactly which invoices a payment covers.</li><li>For payment platforms, the payout report, since one payout can bundle many payments minus fees.</li></ul>
+<h2 id="matching-order">Matching order</h2>
+<p>Work from most certain to least certain.</p>
+<ol><li><strong>Reference match.</strong> The payment reference contains an invoice number and the amount equals that invoice's open balance. Apply it.</li><li><strong>Remittance advice.</strong> The client told you which invoices. Apply as stated, then check the sum.</li><li><strong>Exact amount, same client.</strong> The payer is a known client and the amount equals one open invoice. Apply it, but if two open invoices have the same amount, apply to the oldest only if the user agrees, or ask the client.</li><li><strong>Combination.</strong> The amount equals the sum of several open invoices for that client. Look for the oldest set that adds up. Confirm with remittance or the client if more than one set fits.</li><li><strong>Partial.</strong> The amount is less than any matching total. Apply to the invoice the client names; if they named none, ask the user, since some contracts say how part payments are applied.</li><li><strong>Unknown.</strong> No match. Put it on the unidentified list.</li></ol>
+<h2 id="odd-cases">Odd cases</h2>
+<div class="table"><table><thead><tr><th>What you see</th><th>What to do</th></tr></thead><tbody><tr><td>Payer name differs from the client name</td><td>Parent company, a payment service, or a person paying for a company. Ask the user before applying</td></tr><tr><td>Overpayment</td><td>Apply to the invoice, record the excess as a credit on the account, ask the user whether to refund or carry forward</td></tr><tr><td>Short by a small odd amount</td><td>Often bank or platform fees; see the foreign-currency-invoicing skill</td></tr><tr><td>Short by a round or line-item amount</td><td>Possibly a disputed line; ask the client what the difference is for</td></tr><tr><td>Payout from a platform</td><td>Split it into the underlying payments; record the platform fee as a cost, not as a short payment</td></tr><tr><td>Payment then reversed</td><td>A bounced payment or a card chargeback; reopen the invoice and tell the user</td></tr><tr><td>Payment for an invoice that was credited</td><td>Likely a refund is due; flag it</td></tr></tbody></table></div>
+<h2 id="worked-example">Worked example</h2>
+<p>Hypothetical open invoices for Alpha Ltd: INV-0040 for 500, INV-0042 for 880, INV-0045 for 300. A payment of 1,380 arrives from &quot;Alpha Holdings&quot; with reference &quot;MAR PAYMENT&quot;.</p>
+<ul><li>The name is not exactly the client. Ask the user whether Alpha Holdings pays for Alpha Ltd.</li><li>500 + 880 = 1,380. The other set, 880 + 300 = 1,180, does not fit. Only one combination matches.</li><li>Once the user confirms the payer, apply 500 to INV-0040 and 880 to INV-0042. INV-0045 stays open.</li></ul>
+<h2 id="unidentified-payments">Unidentified payments</h2>
+<p>Keep a short list: date, amount, payer name, reference, and what was tried. Do not apply a payment to an invoice on a hunch to clear the list. Ask the user to contact the likely payer, or the bank, for details. Money with no match stays unapplied until someone confirms where it belongs.</p>
+<h2 id="check-the-batch">Check the batch</h2>
+<p>After matching:</p>
+<pre><code class="language-text">Total received in the batch = total applied to invoices + credits on account + unidentified</code></pre>
+<p>If the two sides differ, an item was skipped or counted twice. Give the user the matched list, the credits, and the unidentified list. Update invoice status in the user's tool only after the user approves the batch, and never issue refunds; the user does that.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/invoicing-skills --skill customer-payment-matching</code></pre><p>Or copy the <code>skills/customer-payment-matching</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#inputs">Inputs</a></li><li><a href="#matching-order">Matching order</a></li><li><a href="#odd-cases">Odd cases</a></li><li><a href="#worked-example">Worked example</a></li><li><a href="#unidentified-payments">Unidentified payments</a></li><li><a href="#check-the-batch">Check the batch</a></li></ul></div>
+<div class="box"><h2>More Invoicing Skills</h2><ul><li><a href="../bad-debt-write-off/">Bad Debt Write-Off</a></li><li><a href="../client-credit-check/">Client Credit Check</a></li><li><a href="../credit-note-corrections/">Credit Note Corrections</a></li><li><a href="../foreign-currency-invoicing/">Foreign Currency Invoicing</a></li><li><a href="../invoice-dispute-resolution/">Invoice Dispute Resolution</a></li><li><a href="../invoice-numbering-scheme/">Invoice Numbering Scheme</a></li><li><a href="../invoice-tax-lines-check/">Invoice Tax Lines Check</a></li><li><a href="../invoice-writer/">Invoice Writer</a></li><li><a href="../milestone-deposit-billing/">Milestone and Deposit Billing</a></li><li><a href="../overdue-invoice-escalation/">Overdue Invoice Escalation</a></li><li><a href="../payment-redirection-fraud-check/">Payment Redirection Fraud Check</a></li><li><a href="../payment-reminder-sequence/">Payment Reminder Sequence</a></li><li><a href="../payment-terms-chooser/">Payment Terms Chooser</a></li><li><a href="../receivables-aging-report/">Receivables Aging Report</a></li><li><a href="../retainer-recurring-invoicing/">Retainer and Recurring Invoicing</a></li><li><a href="../statement-of-account/">Statement of Account</a></li><li><a href="../supplier-setup-for-large-clients/">Supplier Setup for Large Clients</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://github.com/asimcreative/web-dev-skills">web-dev-skills</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>
