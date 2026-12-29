@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Receivables Aging Report: free agent skill | Invoicing Skills</title>
+<meta name="description" content="Builds and reads an accounts receivable list with aging buckets, shows who owes what and for how long, works out days sales outstanding, and turns the list...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/invoicing-skills/skill/receivables-aging-report/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Invoicing Skills">
+<meta property="og:title" content="Receivables Aging Report: free agent skill | Invoicing Skills">
+<meta property="og:description" content="Builds and reads an accounts receivable list with aging buckets, shows who owes what and for how long, works out days sales outstanding, and turns the list into a weekly chasing plan. Use when...">
+<meta property="og:url" content="https://asimcreative.github.io/invoicing-skills/skill/receivables-aging-report/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4e5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/invoicing-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Receivables Aging Report","name":"Receivables Aging Report","description":"Builds and reads an accounts receivable list with aging buckets, shows who owes what and for how long, works out days sales outstanding, and turns the list into a weekly chasing plan. Use when someone asks \"who owes me money\", \"accounts receivable aging\", \"AR aging report\", \"receivables list in a spreadsheet\", \"how much is overdue\", \"DSO\" or wants to track unpaid invoices.","url":"https://asimcreative.github.io/invoicing-skills/skill/receivables-aging-report/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"receivables aging report, invoicing, invoice, accounts-receivable, payment-terms, payment-reminders","isPartOf":{"@type":"CreativeWork","name":"Invoicing Skills","url":"https://asimcreative.github.io/invoicing-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/invoicing-skills/skill/receivables-aging-report/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Invoicing Skills","item":"https://asimcreative.github.io/invoicing-skills/"},{"@type":"ListItem","position":2,"name":"Receivables Aging Report","item":"https://asimcreative.github.io/invoicing-skills/skill/receivables-aging-report/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Invoicing Skills</a> / Receivables Aging Report</nav>
+<h1>Receivables Aging Report</h1>
+<p>Builds and reads an accounts receivable list with aging buckets, shows who owes what and for how long, works out days sales outstanding, and turns the list into a weekly chasing plan. Use when someone asks &quot;who owes me money&quot;, &quot;accounts receivable aging&quot;, &quot;AR aging report&quot;, &quot;receivables list in a spreadsheet&quot;, &quot;how much is overdue&quot;, &quot;DSO&quot; or wants to track unpaid invoices.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/invoicing-skills/blob/main/skills/receivables-aging-report/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 18 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and process. They are not legal, tax or accounting advice. Invoice, tax and debt recovery rules differ by country and change over time, so check the official source and confirm with a qualified accountant or lawyer where it matters.</p>
+<div class="layout">
+<article class="skill">
+<p>A receivables list answers three questions: who owes money, how much, and how late. Grouping the open amounts by age shows where cash is stuck and which clients need a call this week. This skill builds the list from invoices and payments, checks it adds up, and turns it into actions.</p>
+<h2 id="source-data">Source data</h2>
+<p>Ask the user for an export, or a list, of:</p>
+<ul><li>Every invoice issued: number, client, invoice date, due date, total, currency.</li><li>Every credit note, with the invoice it relates to.</li><li>Every payment received, with date, amount and which invoice it paid. If payments are not matched yet, use the customer-payment-matching skill first.</li></ul>
+<p>The open balance of each invoice is its total, minus credit notes against it, minus payments applied to it. Only invoices with an open balance above zero go on the list.</p>
+<h2 id="the-list">The list</h2>
+<p>One row per open invoice. A spreadsheet works well.</p>
+<pre><code class="language-text">Client | Invoice | Invoice date | Due date | Total | Paid | Credited | Open | Days overdue | Bucket | Last contact | Next action | Owner</code></pre>
+<p>Days overdue = report date minus due date. Negative means not due yet.</p>
+<p>Buckets, based on days past the due date:</p>
+<pre><code class="language-text">Current        not yet due
+1 to 30        days past due
+31 to 60
+61 to 90
+Over 90</code></pre>
+<p>Some businesses age from the invoice date instead. Pick one and write it at the top of the report, because the same invoice lands in different buckets under each method.</p>
+<h2 id="summary-by-client">Summary by client</h2>
+<pre><code class="language-text">Client     Current   1-30    31-60   61-90   90+    Total open
+Alpha Ltd   1,200    880       0       0      0      2,080
+Beta Co         0      0   1,500       0      0      1,500
+Gamma LLC       0      0       0       0    640        640
+Total       1,200    880   1,500       0    640      4,220</code></pre>
+<p>Hypothetical figures. The bottom-right total must equal the sum of all open balances from the detailed list. If it does not, a payment or credit is missing or misapplied.</p>
+<h2 id="days-sales-outstanding">Days sales outstanding</h2>
+<p>DSO is a rough measure of how many days, on average, sales take to turn into cash. One common version:</p>
+<pre><code class="language-text">DSO = (receivables at end of period / credit sales in the period) x days in the period</code></pre>
+<p>Hypothetical: receivables 4,220, sales in the last 90 days 12,000. DSO = 4,220 / 12,000 x 90 = about 32 days. Compare it with the user's own payment terms and with their own past months, not with a number from elsewhere. If terms are 14 days and DSO is 32, clients are paying late on average. DSO is distorted by seasonal sales and one large invoice; read it alongside the buckets.</p>
+<h2 id="from-report-to-actions">From report to actions</h2>
+<p>Go through the list oldest first and give every row a next action and a date:</p>
+<ul><li><strong>Current:</strong> nothing, unless the invoice is large; a heads-up before due helps.</li><li><strong>1 to 30:</strong> reminders from the payment-reminder-sequence skill.</li><li><strong>31 to 60:</strong> a call to the person who pays, and a written payment date.</li><li><strong>61 to 90:</strong> decide on pausing work and the steps in the overdue-invoice-escalation skill.</li><li><strong>Over 90:</strong> escalate or plan a write-off with the user and their accountant.</li></ul>
+<p>Also flag concentration. If one client holds a large share of the total open amount, the user's cash depends on them; say so.</p>
+<h2 id="mistakes-that-make-the-report-lie">Mistakes that make the report lie</h2>
+<ul><li>Unapplied payments. A payment received but not matched leaves an invoice looking unpaid, and the client gets an embarrassing reminder.</li><li>Credit notes not linked to their invoice.</li><li>Mixing currencies in one total. Keep a section per currency, or convert at a stated rate and date.</li><li>Using the invoice date for some rows and the due date for others.</li><li>Deleting paid rows from a spreadsheet instead of marking them paid. Keep history in a separate tab.</li></ul>
+<h2 id="weekly-routine">Weekly routine</h2>
+<p>Refresh the data, rebuild the list, check the totals tie out, update last contact and next action, and show the user the summary and the five oldest items. The agent does not send any reminder from the list without the user's go-ahead.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/invoicing-skills --skill receivables-aging-report</code></pre><p>Or copy the <code>skills/receivables-aging-report</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#source-data">Source data</a></li><li><a href="#the-list">The list</a></li><li><a href="#summary-by-client">Summary by client</a></li><li><a href="#days-sales-outstanding">Days sales outstanding</a></li><li><a href="#from-report-to-actions">From report to actions</a></li><li><a href="#mistakes-that-make-the-report-lie">Mistakes that make the report lie</a></li><li><a href="#weekly-routine">Weekly routine</a></li></ul></div>
+<div class="box"><h2>More Invoicing Skills</h2><ul><li><a href="../bad-debt-write-off/">Bad Debt Write-Off</a></li><li><a href="../client-credit-check/">Client Credit Check</a></li><li><a href="../credit-note-corrections/">Credit Note Corrections</a></li><li><a href="../customer-payment-matching/">Customer Payment Matching</a></li><li><a href="../foreign-currency-invoicing/">Foreign Currency Invoicing</a></li><li><a href="../invoice-dispute-resolution/">Invoice Dispute Resolution</a></li><li><a href="../invoice-numbering-scheme/">Invoice Numbering Scheme</a></li><li><a href="../invoice-tax-lines-check/">Invoice Tax Lines Check</a></li><li><a href="../invoice-writer/">Invoice Writer</a></li><li><a href="../milestone-deposit-billing/">Milestone and Deposit Billing</a></li><li><a href="../overdue-invoice-escalation/">Overdue Invoice Escalation</a></li><li><a href="../payment-redirection-fraud-check/">Payment Redirection Fraud Check</a></li><li><a href="../payment-reminder-sequence/">Payment Reminder Sequence</a></li><li><a href="../payment-terms-chooser/">Payment Terms Chooser</a></li><li><a href="../retainer-recurring-invoicing/">Retainer and Recurring Invoicing</a></li><li><a href="../statement-of-account/">Statement of Account</a></li><li><a href="../supplier-setup-for-large-clients/">Supplier Setup for Large Clients</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://github.com/asimcreative/web-dev-skills">web-dev-skills</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

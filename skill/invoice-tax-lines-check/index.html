@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice Tax Lines Check: free agent skill | Invoicing Skills</title>
+<meta name="description" content="Checks the sales tax, VAT or GST shown on an invoice for the questions that decide it, such as registration, where the buyer is, business or consumer, mixed...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/invoicing-skills/skill/invoice-tax-lines-check/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Invoicing Skills">
+<meta property="og:title" content="Invoice Tax Lines Check: free agent skill | Invoicing Skills">
+<meta property="og:description" content="Checks the sales tax, VAT or GST shown on an invoice for the questions that decide it, such as registration, where the buyer is, business or consumer, mixed rates, exemptions and reverse charge...">
+<meta property="og:url" content="https://asimcreative.github.io/invoicing-skills/skill/invoice-tax-lines-check/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4e5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/invoicing-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Invoice Tax Lines Check","name":"Invoice Tax Lines Check","description":"Checks the sales tax, VAT or GST shown on an invoice for the questions that decide it, such as registration, where the buyer is, business or consumer, mixed rates, exemptions and reverse charge wording, then flags what the user must confirm with their tax authority or accountant. Use when someone asks \"do I charge VAT on this invoice\", \"how to show GST on an invoice\", \"reverse charge wording\", \"tax on invoice for a foreign client\" or \"is my invoice tax correct\".","url":"https://asimcreative.github.io/invoicing-skills/skill/invoice-tax-lines-check/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"invoice tax lines check, invoicing, invoice, accounts-receivable, payment-terms, payment-reminders","isPartOf":{"@type":"CreativeWork","name":"Invoicing Skills","url":"https://asimcreative.github.io/invoicing-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/invoicing-skills/skill/invoice-tax-lines-check/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Invoicing Skills","item":"https://asimcreative.github.io/invoicing-skills/"},{"@type":"ListItem","position":2,"name":"Invoice Tax Lines Check","item":"https://asimcreative.github.io/invoicing-skills/skill/invoice-tax-lines-check/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Invoicing Skills</a> / Invoice Tax Lines Check</nav>
+<h1>Invoice Tax Lines Check</h1>
+<p>Checks the sales tax, VAT or GST shown on an invoice for the questions that decide it, such as registration, where the buyer is, business or consumer, mixed rates, exemptions and reverse charge wording, then flags what the user must confirm with their tax authority or accountant. Use when someone asks &quot;do I charge VAT on this invoice&quot;, &quot;how to show GST on an invoice&quot;, &quot;reverse charge wording&quot;, &quot;tax on invoice for a foreign client&quot; or &quot;is my invoice tax correct&quot;.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/invoicing-skills/blob/main/skills/invoice-tax-lines-check/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 18 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and process. They are not legal, tax or accounting advice. Invoice, tax and debt recovery rules differ by country and change over time, so check the official source and confirm with a qualified accountant or lawyer where it matters.</p>
+<div class="layout">
+<article class="skill">
+<p>Tax on an invoice is where a small error becomes someone else's problem: the client cannot reclaim it, or the seller owes tax they never collected. Rates, thresholds and wording are set by each country, and sometimes by state or province, and they change. This skill does not decide the tax. It works through the facts that decide it, checks the arithmetic, and produces a list of questions for the official source or an accountant. Never state a rate, threshold or legal phrase from memory.</p>
+<h2 id="the-deciding-questions">The deciding questions</h2>
+<p>Work through these in order and write down each answer.</p>
+<ol><li><strong>Is the seller registered</strong> for sales tax, VAT or GST where they are? If not, they usually must not show tax on the invoice. Ask if they are near a registration threshold; crossing it can bring duties from a set date.</li><li><strong>What is being sold:</strong> goods, services, digital services, or a mix? Rules often differ by type.</li><li><strong>Where is the buyer,</strong> and where is the supply treated as taking place? For services across borders this is often not where the seller is.</li><li><strong>Is the buyer a business or a consumer?</strong> Many systems treat business-to-business cross-border sales differently, for example by moving the duty to account for tax to the buyer (often called reverse charge). Ask whether the buyer gave a valid tax number, and whether it can be checked in an official register.</li><li><strong>Which rate applies to each line?</strong> Some items may be at a reduced rate, zero-rated or exempt. These are different things in many systems, and each may need its own wording.</li><li><strong>Is there a required phrase</strong> for no tax, zero rate, exemption or reverse charge? Some countries specify the wording or a legal reference.</li><li><strong>What currency must tax be shown in?</strong> Some systems require the tax amount in the local currency even when the invoice is in another one.</li></ol>
+<h2 id="arithmetic-checks">Arithmetic checks</h2>
+<pre><code class="language-text">For each tax rate on the invoice:
+  taxable_base(rate) = sum of line totals at that rate, after line discounts
+  tax(rate)          = taxable_base(rate) x rate, rounded as local rules say
+total = sum of all line totals + sum of all tax amounts</code></pre>
+<ul><li>Tax is on the base after discounts, not before, unless local rules say otherwise.</li><li>Round per line or per rate as the local rules or the tool require, and do it the same way on every invoice. Show the base and the tax amount for each rate.</li><li>If prices were quoted as tax-inclusive, back the tax out: <code>tax = gross x rate / (1 + rate)</code>. With a hypothetical 20% rate and a gross of 120, tax is 120 x 0.20 / 1.20 = 20.</li></ul>
+<h2 id="fields-that-often-must-appear-on-a-tax-invoice">Fields that often must appear on a tax invoice</h2>
+<p>Lists differ by country, so treat this as a checklist of things to confirm, not a legal list: the words &quot;tax invoice&quot; or similar, the seller's tax number, the buyer's tax number for business sales, the date of supply if different from the invoice date, the rate and amount for each rate, the tax total, and any required wording for zero rate, exemption or reverse charge.</p>
+<h2 id="output-format">Output format</h2>
+<p>Give the user a short report:</p>
+<pre><code class="language-text">Invoice INV-2026-0042
+Facts:     seller registered in [country]; buyer is a business in [country]; services; buyer tax number given
+Arithmetic: base 880.00 at [rate], tax [amount], total [amount]  -&gt; adds up / does not add up
+Wording:   invoice shows &quot;[phrase]&quot;
+To confirm with tax authority or accountant:
+  - whether this service is taxed where the seller is or where the buyer is
+  - the exact wording required for [reverse charge / exemption]
+  - whether the buyer's tax number must be verified, and how</code></pre>
+<h2 id="where-people-go-wrong">Where people go wrong</h2>
+<ul><li>Charging tax before registering, or not charging it after registering.</li><li>Applying the seller's home rate to a foreign buyer without checking place-of-supply rules.</li><li>Leaving out the buyer's tax number on a business sale where it matters for the treatment.</li><li>Writing &quot;tax exempt&quot; when the item is zero-rated, or the other way round.</li><li>One tax line for an invoice with lines at two rates.</li><li>Rounding tax on the total when the system rounds per line, so the client's books show a different figure.</li></ul>
+<h2 id="stop-and-refer">Stop and refer</h2>
+<p>If any of the deciding questions has no clear answer, say so and tell the user to check the official tax authority website for their country or speak to a qualified accountant before sending. The agent does not file returns, register for tax or submit anything to a tax authority.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/invoicing-skills --skill invoice-tax-lines-check</code></pre><p>Or copy the <code>skills/invoice-tax-lines-check</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#the-deciding-questions">The deciding questions</a></li><li><a href="#arithmetic-checks">Arithmetic checks</a></li><li><a href="#fields-that-often-must-appear-on-a-tax-invoice">Fields that often must appear on a tax invoice</a></li><li><a href="#output-format">Output format</a></li><li><a href="#where-people-go-wrong">Where people go wrong</a></li><li><a href="#stop-and-refer">Stop and refer</a></li></ul></div>
+<div class="box"><h2>More Invoicing Skills</h2><ul><li><a href="../bad-debt-write-off/">Bad Debt Write-Off</a></li><li><a href="../client-credit-check/">Client Credit Check</a></li><li><a href="../credit-note-corrections/">Credit Note Corrections</a></li><li><a href="../customer-payment-matching/">Customer Payment Matching</a></li><li><a href="../foreign-currency-invoicing/">Foreign Currency Invoicing</a></li><li><a href="../invoice-dispute-resolution/">Invoice Dispute Resolution</a></li><li><a href="../invoice-numbering-scheme/">Invoice Numbering Scheme</a></li><li><a href="../invoice-writer/">Invoice Writer</a></li><li><a href="../milestone-deposit-billing/">Milestone and Deposit Billing</a></li><li><a href="../overdue-invoice-escalation/">Overdue Invoice Escalation</a></li><li><a href="../payment-redirection-fraud-check/">Payment Redirection Fraud Check</a></li><li><a href="../payment-reminder-sequence/">Payment Reminder Sequence</a></li><li><a href="../payment-terms-chooser/">Payment Terms Chooser</a></li><li><a href="../receivables-aging-report/">Receivables Aging Report</a></li><li><a href="../retainer-recurring-invoicing/">Retainer and Recurring Invoicing</a></li><li><a href="../statement-of-account/">Statement of Account</a></li><li><a href="../supplier-setup-for-large-clients/">Supplier Setup for Large Clients</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://github.com/asimcreative/web-dev-skills">web-dev-skills</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>
