@@ -1,27 +1,27 @@
 {
   "name": "invoicing-skills",
   "title": "Invoicing Skills",
-  "headline": "freelancers and small businesses who want clear invoices, fair terms and paid receivables",
-  "description": "Agent skills for invoices, payment terms, reminders and receivables",
-  "intro": "Invoicing Skills is a free, open-source collection of 18 agent skills for writing clear invoices, setting payment terms, chasing late payments and keeping a receivables list that adds up. Each skill is a SKILL.md file that tells an AI agent what to ask, the order of work, the common traps and what to check before anything goes to a client. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "headline": "writing invoices, chasing late payments and managing accounts receivable as a freelancer or small business",
+  "description": "Invoicing agent skills: invoices, payment reminders and receivables",
+  "intro": "Invoicing Skills is a free, open-source collection of 18 agent skills for creating invoices, setting payment terms, sending payment reminder emails, correcting invoices with credit notes and managing accounts receivable. Each skill is a SKILL.md file that tells an AI agent what to ask, the order of work, the common traps and what to check before anything goes to a client. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
   "audience": "For freelancers, small business owners, office managers and bookkeepers who send invoices and need to get paid on time. You get invoice layouts, numbering rules, payment terms wording, reminder emails, dispute replies, aging reports, payment matching steps and fraud checks, written so a beginner can follow them and an experienced finance person would sign off on them. The agent drafts and checks; you approve every message and every change to your records.",
   "notice": "These skills are for education and process. They are not legal, tax or accounting advice. Invoice, tax and debt recovery rules differ by country and change over time, so check the official source and confirm with a qualified accountant or lawyer where it matters.",
   "accent": "#1d4e5c",
   "category": "productivity",
-  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "invoicing", "invoice", "accounts-receivable", "payment-terms", "payment-reminders", "late-payments", "credit-notes", "small-business", "freelancing", "bookkeeping", "cash-flow", "aging-report"],
+  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "invoicing", "invoice", "invoice-template", "billing", "accounts-receivable", "payment-terms", "payment-reminders", "late-payments", "credit-notes", "invoice-fraud", "small-business", "freelancing", "bookkeeping", "cash-flow", "aging-report"],
   "tryFirst": [
-    { "problem": "I need to send my first invoice to a client and do not know what to put on it", "skill": "invoice-writer" },
-    { "problem": "My client is two weeks late and I want a polite reminder that still gets paid", "skill": "payment-reminder-sequence" },
+    { "problem": "I finished a job and need to send my first invoice, but I do not know what to put on it", "skill": "invoice-writer" },
+    { "problem": "My client is two weeks late and I want a polite reminder email that still gets me paid", "skill": "payment-reminder-sequence" },
     { "problem": "I sent an invoice with the wrong amount and need to fix it properly", "skill": "credit-note-corrections" },
     { "problem": "I have no idea who owes me what or how late they are", "skill": "receivables-aging-report" },
-    { "problem": "The client has ignored every reminder for two months", "skill": "overdue-invoice-escalation" },
+    { "problem": "The client has ignored every reminder for two months and will not pay", "skill": "overdue-invoice-escalation" },
     { "problem": "A client got an email saying my bank details changed and I never sent it", "skill": "payment-redirection-fraud-check" }
   ],
   "faq": [
-    { "q": "What should an invoice include?", "a": "At least a unique invoice number, the invoice date, the seller's and buyer's legal names and addresses, clear line items with quantities and prices, the total and currency, a due date and payment details. Tax invoices often need more, such as tax numbers and the tax rate and amount, and the exact list depends on the country." },
-    { "q": "Can I edit an invoice after I have sent it?", "a": "The safe practice is no. Issue a credit note that reverses all or part of the original, then a new invoice if needed, so both sets of books stay consistent. Local rules on corrections differ, so check with an accountant." },
+    { "q": "What should an invoice include?", "a": "At least a unique invoice number, the invoice date, the seller's and buyer's names and addresses, clear line items with quantities and prices, the total and currency, a due date and payment details. A tax invoice often needs more, such as tax numbers and the rate and amount of tax, and the exact list depends on the country, so check your tax authority's guidance." },
+    { "q": "How do I correct an invoice I already sent?", "a": "Do not edit or delete the sent invoice. Issue a credit note that reverses all or part of it, then a new invoice with a new number if needed, so your books and the client's stay consistent. Local correction rules differ, so check with an accountant." },
     { "q": "What does Net 30 mean on an invoice?", "a": "It means payment is due within 30 days of the invoice date. Writing the actual due date on the invoice avoids arguments about when the 30 days started." },
-    { "q": "How often should I send payment reminders?", "a": "A common pattern is a note a few days before the due date, one on or just after it, then roughly weekly for about three weeks, before moving to a call and formal steps. Adjust it to your terms and your relationship with the client." },
+    { "q": "How do I politely ask a client to pay an overdue invoice?", "a": "Send a short email that names the invoice number, amount and due date, attaches the invoice again and asks whether anything is blocking payment. Follow up about once a week, then call, and only mention a consequence that your contract allows and you will really take." },
     { "q": "Can I charge a late fee on an overdue invoice?", "a": "Usually only if the client agreed to it in the contract or the law gives you that right. Some countries give businesses statutory interest on late business payments, while consumer debts often have stricter limits, so check the rules where you and the client are." },
     { "q": "What is an accounts receivable aging report?", "a": "It is a list of unpaid invoices grouped by how long they are past due, such as current, 1 to 30, 31 to 60, 61 to 90 and over 90 days. It shows where cash is stuck and which clients to contact first." }
   ]

@@ -1,10 +1,10 @@
 ---
 name: bad-debt-write-off
-description: Helps decide when an unpaid invoice should be written off as a bad debt, what evidence to keep, how the write-off is usually recorded, and the tax points to raise with an accountant, such as reclaiming sales tax already paid on the invoice. Use when someone asks "when should I write off an unpaid invoice", "bad debt", "client went out of business and owes me", "how to record an uncollectible invoice", "can I claim back VAT on a bad debt" or "allowance for doubtful accounts".
+description: Decides when an unpaid invoice should be written off as a bad debt, lists the evidence to keep, outlines how the write-off is usually recorded and prepares the tax questions for an accountant, such as reclaiming VAT, GST or sales tax already paid. Use when someone asks "when should I write off an unpaid invoice", "how to write off bad debt", "client went out of business and owes me", "how to record an uncollectible invoice", "can I claim back VAT on a bad debt" or "allowance for doubtful accounts".
 license: MIT
 ---
 
-# Bad Debt Write-Off
+# Bad Debt Write-Off for Unpaid Invoices
 
 Some invoices will never be paid. Keeping them on the receivables list makes the business look richer than it is and keeps the user chasing money that is gone. Writing a debt off is a bookkeeping and tax decision, not a statement that the client no longer owes it. This skill helps the user judge when to stop, gather the evidence and prepare clear notes for their accountant. Tax treatment of bad debts differs by country, so the accountant or tax authority has the final word.
 

@@ -1,10 +1,10 @@
 ---
 name: milestone-deposit-billing
-description: Plans and issues staged invoices for projects, with a deposit, milestone payments tied to deliverables a client can sign off, a running total of what is billed and paid, and the final balance invoice. Use when someone asks "how do I bill a big project in stages", "deposit invoice", "milestone payments", "progress billing", "invoice 50 percent up front" or needs to track how much of a project has been billed.
+description: Plans and issues staged invoices for projects, with a deposit, milestone payments tied to deliverables a client can sign off, a running total of what is billed and paid, and the final balance invoice. Use when someone asks "how do I bill a big project in stages", "deposit invoice", "milestone payment schedule", "progress billing", "invoice 50 percent up front", "final balance invoice" or needs to track how much of a project has been billed.
 license: MIT
 ---
 
-# Milestone and Deposit Billing
+# Milestone and Deposit Billing for Projects
 
 Long projects should not be billed in one invoice at the end. Staged billing keeps cash coming in, limits how much the seller can lose if the client stops paying, and gives both sides a clear point to agree that a stage is done. This skill builds the billing schedule, writes each stage invoice and keeps the running tally straight.
 

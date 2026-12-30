@@ -1,10 +1,10 @@
 ---
 name: customer-payment-matching
-description: Matches money received from clients to the invoices it pays, including partial payments, one payment covering several invoices, overpayments, short payments, payments with no reference and payments from a different company name. Use when someone asks "which invoice is this payment for", "match payments to invoices", "client paid a different amount", "unidentified payment", "apply payment to invoice" or "reconcile receivables with the bank".
+description: Matches money received from clients to the invoices it pays, including partial payments, one payment covering several invoices, overpayments, short payments, payments with no reference and payments from a different company name, then checks the batch adds up. Use when someone asks "which invoice is this payment for", "match payments to invoices", "client paid a different amount", "unidentified payment", "apply payment to invoice", "cash application" or "reconcile receivables with the bank".
 license: MIT
 ---
 
-# Customer Payment Matching
+# Match Customer Payments to Invoices
 
 Every unmatched payment creates two problems: an invoice that looks unpaid, and money in the bank nobody can explain. Matching them carefully stops wrong reminders, keeps the receivables list true, and gives the accountant clean books. This skill works through a batch of receipts and applies each one to the right invoice, or flags it for the user.
 
@@ -37,6 +37,7 @@ Work from most certain to least certain.
 | Payout from a platform | Split it into the underlying payments; record the platform fee as a cost, not as a short payment |
 | Payment then reversed | A bounced payment or a card chargeback; reopen the invoice and tell the user |
 | Payment for an invoice that was credited | Likely a refund is due; flag it |
+| Payment in a different currency from the invoice | Record what actually arrived; the gap is an exchange difference, not a short payment, unless the contract fixed the amount in the invoice currency |
 
 ## Worked example
 

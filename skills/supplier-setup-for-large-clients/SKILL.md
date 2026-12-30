@@ -1,10 +1,10 @@
 ---
 name: supplier-setup-for-large-clients
-description: Gets a seller set up to be paid by a large company or public body, covering supplier registration forms, tax and bank verification documents, purchase orders, invoice portals, approval chains and payment runs, so the first invoice is not stuck for weeks. Use when someone asks "client sent a vendor form", "how do I get set up as a supplier", "invoice portal rejected my invoice", "what is a PO number and do I need one", "big company has not paid my first invoice" or "supplier onboarding".
+description: Gets a seller set up to be paid by a large company or public body, covering supplier registration forms, tax and bank verification documents, purchase orders, invoice portals, approval chains and payment runs, so the first invoice is not stuck for weeks. Use when someone asks "client sent a vendor form", "how do I get set up as a supplier", "vendor onboarding", "invoice portal rejected my invoice", "what is a PO number and do I need one", "big company has not paid my first invoice" or "supplier onboarding".
 license: MIT
 ---
 
-# Supplier Setup for Large Clients
+# Supplier Onboarding, Purchase Orders and Invoice Portals
 
 Large companies and public bodies pay through a process, not a person. Before they can pay a new seller, the seller must exist in their supplier system, the work must have a purchase order, and the invoice must match both. A first invoice sent before that is done often sits in a queue nobody watches. This skill gets the setup done in parallel with the work, so the first invoice is payable on day one.
 
@@ -52,7 +52,7 @@ Some clients require invoices to be uploaded to a portal or sent in an electroni
 
 ## The approval chain
 
-Typical path: the budget holder confirms the work was received, accounts payable matches the invoice to the PO and receipt, then it joins the next payment run. Ask the contact to confirm receipt in the system after delivery. A missing receipt confirmation is the most common reason a matched invoice still does not pay.
+Typical path: the budget holder confirms the work was received, accounts payable matches the invoice to the PO and receipt, then it joins the next payment run. Ask the contact to confirm receipt in the system after delivery. A missing receipt confirmation is a frequent reason a matched invoice still does not pay, and the seller cannot fix it alone.
 
 ## When the first invoice is late
 

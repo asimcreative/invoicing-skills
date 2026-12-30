@@ -1,7 +1,7 @@
 {
   "name": "invoicing-skills",
   "version": "1.0.0",
-  "description": "Freelancers and small businesses who want clear invoices, fair terms and paid receivables. 18 skills.",
+  "description": "Writing invoices, chasing late payments and managing accounts receivable as a freelancer or small business. 18 skills.",
   "author": {
     "name": "Muhammad Asim Saleem",
     "url": "https://www.asimsaleem.dev"
@@ -17,6 +17,6 @@
     "skills",
     "invoicing",
     "invoice",
-    "accounts-receivable"
+    "invoice-template"
   ]
 }

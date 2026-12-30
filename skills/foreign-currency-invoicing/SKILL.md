@@ -1,17 +1,17 @@
 ---
 name: foreign-currency-invoicing
-description: Prepares invoices for clients in other countries, choosing the invoice currency, giving bank or payment details that work across borders, deciding who pays transfer fees, recording exchange rates and handling a payment that arrives short. Use when someone asks "how do I invoice a client abroad", "invoice in USD or my currency", "international bank details on invoice", "client paid less because of bank fees", "SWIFT or IBAN on invoice" or "exchange rate on invoice".
+description: "Prepares invoices for clients in other countries: choosing the invoice currency, giving bank details that work across borders, agreeing who pays transfer fees, recording exchange rates and handling a payment that arrives short. Use when someone asks \"how do I invoice a client abroad\", \"invoice in USD or my currency\", \"international bank details on invoice\", \"client paid less because of bank fees\", \"SWIFT or IBAN on invoice\", \"OUR SHA BEN charges\" or \"exchange rate on invoice\"."
 license: MIT
 ---
 
-# Foreign Currency Invoicing
+# Invoicing International Clients in a Foreign Currency
 
-Invoicing a client abroad adds three risks to an ordinary invoice: the exchange rate moves, banks in the chain take fees, and the payment details are wrong for the client's bank. Most short payments on international invoices come from fees nobody agreed to cover. This skill sets the currency, the fee rule and the payment details before the first invoice, and handles the money when it lands.
+Invoicing a client abroad adds three risks to an ordinary invoice: the exchange rate moves, banks in the chain take fees, and the payment details are wrong for the client's bank. A common cause of short payments on international invoices is fees nobody agreed to cover. This skill sets the currency, the fee rule and the payment details before the first invoice, and handles the money when it lands.
 
 ## Agree these in the contract
 
 1. **Invoice currency.** The currency the price is fixed in. Whoever's currency it is not carries the exchange risk.
-2. **Who pays fees.** The sender's bank fee, any intermediary bank fees and the receiving bank fee. Bank transfer instructions often have a charge option where the sender pays all, the receiver pays all, or each pays their own bank. Name the one wanted.
+2. **Who pays fees.** The sender's bank fee, any intermediary bank fees and the receiving bank fee. International transfer instructions usually carry a charge code: OUR (the sender pays all charges), SHA (each side pays its own bank) or BEN (the receiver pays all, deducted from the amount). Name the one wanted in the contract and on the invoice. Even with OUR, an intermediary or the receiving bank can still take a fee, so agree what happens to a small shortfall.
 3. **Accepted methods.** International bank transfer, a payment platform, or card. Each has different costs and speed. Ask the user which ones they already have and what each charges; do not quote fees from memory.
 4. **Rate for any conversion.** If the price is set in one currency but paid in another, say which rate source and which date are used.
 
@@ -58,7 +58,7 @@ Hypothetical: invoice of 2,000 USD, 1,972 arrives.
 A polite note, for the user to approve:
 
 ```text
-Thanks for the payment for INV-2026-0050. 1,972.00 USD reached us; the 28.00 difference looks like transfer fees. Our terms have the sender covering transfer fees, so I have added 28.00 to the next invoice. If you would prefer to settle it now, the details are unchanged.
+Thanks for the payment for INV-2026-0050. 1,972.00 USD reached us; the 28.00 difference looks like transfer fees. Our terms have the sender covering transfer fees, so unless you would rather settle it now, I will add 28.00 to the next invoice. The bank details are unchanged.
 ```
 
 ## Before the first invoice goes out

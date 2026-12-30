@@ -1,10 +1,10 @@
 ---
 name: client-credit-check
-description: Decides how much credit to give a new or existing client before work starts, using lawful checks on who they are, their payment history and the size of the job, and sets a credit limit, a deposit or advance payment rule and a trigger for review. Use when someone asks "should I give this client 30 days", "how to check if a client will pay", "credit limit for a customer", "new client wants terms", "is this client legit" or is about to start a large job for an unknown business.
+description: Decides how much credit to give a new or existing client before work starts, using lawful checks on who they are, their payment history and the size of the job, then sets a credit limit, a deposit rule and a review trigger. Use when someone asks "should I give this client 30 days", "how to check if a client will pay", "customer credit check", "credit limit for a customer", "new client wants payment terms", "is this client legit" or is about to start a large job for an unknown business.
 license: MIT
 ---
 
-# Client Credit Check
+# Client Credit Check Before Giving Payment Terms
 
 Every invoice with payment terms is a short loan to the client. A seller who checks nothing lends to anyone. This skill sizes that loan: it checks the client exists and is who they say, looks at what can lawfully be learned about how they pay, and sets limits that match the risk. It uses only checks the user is allowed to make, and personal data about individuals is handled under the privacy law where the user works.
 
@@ -60,7 +60,7 @@ Hypothetical wording for the user to approve:
 For new projects of this size, we take a 50% deposit before starting, with the balance due 14 days after delivery. After the first few projects we are happy to review terms.
 ```
 
-Framed as standard policy, a deposit rarely offends a serious client.
+Framed as standard policy that applies to every new client, a deposit is easier to accept than one that sounds like a judgement on this client.
 
 ## Record and revisit
 

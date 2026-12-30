@@ -1,10 +1,10 @@
 ---
 name: invoice-tax-lines-check
-description: Checks the sales tax, VAT or GST shown on an invoice for the questions that decide it, such as registration, where the buyer is, business or consumer, mixed rates, exemptions and reverse charge wording, then flags what the user must confirm with their tax authority or accountant. Use when someone asks "do I charge VAT on this invoice", "how to show GST on an invoice", "reverse charge wording", "tax on invoice for a foreign client" or "is my invoice tax correct".
+description: Checks the sales tax, VAT or GST shown on an invoice against the questions that decide it, such as registration, where the buyer is, business or consumer, mixed rates, exemptions and reverse charge wording, checks the tax arithmetic, then lists what the user must confirm with their tax authority or accountant. Use when someone asks "do I charge VAT on this invoice", "how to show GST on an invoice", "reverse charge wording", "tax on invoice for a foreign client", "how to calculate VAT from a gross price" or "is my invoice tax correct".
 license: MIT
 ---
 
-# Invoice Tax Lines Check
+# Check VAT, GST and Sales Tax on an Invoice
 
 Tax on an invoice is where a small error becomes someone else's problem: the client cannot reclaim it, or the seller owes tax they never collected. Rates, thresholds and wording are set by each country, and sometimes by state or province, and they change. This skill does not decide the tax. It works through the facts that decide it, checks the arithmetic, and produces a list of questions for the official source or an accountant. Never state a rate, threshold or legal phrase from memory.
 
