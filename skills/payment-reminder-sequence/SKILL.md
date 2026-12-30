@@ -1,12 +1,12 @@
 ---
 name: payment-reminder-sequence
-description: Writes a schedule of polite, firm payment reminders from before the due date to a few weeks after it, with the subject lines, timing, tone for each step and what to check before every send. Use when someone asks "how do I remind a client to pay", "payment reminder email", "friendly reminder invoice", "invoice is overdue what do I write", "polite way to ask for payment" or wants automatic reminders set up.
+description: Writes a schedule of polite, firm payment reminder emails from before the due date to a few weeks after it, with subject lines, timing, the tone for each step and what to check before every send. Use when someone asks "how do I remind a client to pay", "payment reminder email", "friendly reminder invoice", "overdue invoice email template", "invoice is overdue what do I write", "polite way to ask for payment" or wants automatic invoice reminders set up.
 license: MIT
 ---
 
-# Payment Reminder Sequence
+# Payment Reminder Emails for Unpaid Invoices
 
-Most late invoices are not refusals. The invoice went to the wrong inbox, is waiting for one approval, or was forgotten. A short, calm series of reminders fixes most of them. The tone moves from helpful to firm, never to rude, and each message makes paying easy. This skill plans the sequence and drafts each message for the user to approve.
+Many late invoices are not refusals. The invoice went to the wrong inbox, is waiting for one approval, or was forgotten. A short, calm series of reminders sorts out many of them. The tone moves from helpful to firm, never to rude, and each message makes paying easy. This skill plans the sequence and drafts each message for the user to approve.
 
 ## Before any reminder
 
@@ -24,7 +24,7 @@ Days are counted from the due date. Adjust to the user's terms and relationship;
 
 | When | Step | Tone |
 | --- | --- | --- |
-| 3 to 5 days before | Heads-up | Helpful: "due on Friday" |
+| 3 to 5 days before | Heads-up | Helpful: "due on Tuesday" |
 | Due date or next day | Due today or just passed | Neutral, factual |
 | About 7 days after | First overdue reminder | Polite, asks if anything is blocking |
 | About 14 days after | Second reminder | Firmer, asks for a payment date |
@@ -39,9 +39,9 @@ Hypothetical names and numbers. Each message names the invoice, the amount, the 
 **Before due**
 
 ```text
-Subject: INV-2026-0042 due Friday 17 March
+Subject: INV-2026-0042 due Tuesday 17 March
 
-Hi Sana, a quick note that invoice INV-2026-0042 for 880.00 USD is due this Friday. I have attached it again in case it helps. Payment details are on page one. Thanks!
+Hi Sana, a quick note that invoice INV-2026-0042 for 880.00 USD is due on Tuesday, 17 March. I have attached it again in case it helps. Payment details are on page one. Thanks!
 ```
 
 **Just overdue**
@@ -84,4 +84,4 @@ Many invoicing tools send reminders on a schedule. Before turning them on, confi
 
 ## Each send
 
-Before each message: recheck payment status, recheck the date maths, and show the user the exact text. Send only after the user approves, and log the date and step in the receivables list.
+Before each message: recheck payment status, recheck the date maths (count days from the due date, and check the weekday matches the date in the text), and show the user the exact text. If the client paid part of the invoice, the next reminder names the remaining balance, not the original total. If the due date fell on a weekend or a bank holiday, allow for the next working day before calling it overdue. Send only after the user approves, and log the date and step in the receivables list.

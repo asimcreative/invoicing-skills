@@ -1,10 +1,10 @@
 ---
 name: invoice-numbering-scheme
-description: Sets up an invoice numbering scheme that stays unique, sequential and easy to audit, with prefixes, yearly resets, separate series for credit notes and a plan for gaps, voided numbers and moving to new software. Use when someone asks "how should I number my invoices", "invoice number format", "can I restart invoice numbers each year", "I skipped an invoice number", or is moving invoices between tools.
+description: Sets up an invoice numbering scheme that stays unique, sequential and easy to audit, with prefixes, yearly resets, a separate series for credit notes and a plan for gaps, voided numbers and moving to new software. Use when someone asks "how should I number my invoices", "invoice number format", "invoice number example", "can I restart invoice numbers each year", "I skipped an invoice number" or is moving invoices between tools.
 license: MIT
 ---
 
-# Invoice Numbering Scheme
+# Invoice Numbering Scheme and Number Format
 
 The invoice number is the key every other record hangs on: the payment reference, the client's approval workflow, the books and a tax audit. A good scheme is boring. Each number is used once, they run in order, and anyone can find the document behind any number. This skill designs that scheme and fixes the usual messes.
 

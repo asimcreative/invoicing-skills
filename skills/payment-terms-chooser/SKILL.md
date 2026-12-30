@@ -1,10 +1,10 @@
 ---
 name: payment-terms-chooser
-description: Helps a seller pick and word payment terms that protect cash flow and that the client will accept, covering due dates, net days, deposits, early payment discounts, late fees, accepted methods and what to put in the contract versus the invoice. Use when someone asks "what payment terms should I use", "net 30 or net 15", "should I ask for a deposit", "how do I add a late fee", "payment terms wording" or sets up terms for a new client.
+description: Helps a seller pick and word payment terms that protect cash flow and that the client will accept, covering due dates, net days, deposits, early payment discounts, late fees, accepted methods and what goes in the contract versus the invoice. Use when someone asks "what payment terms should I use", "net 30 or net 15", "what does net 30 mean", "should I ask for a deposit", "2/10 net 30", "how do I add a late fee", "payment terms wording" or sets up terms for a new client.
 license: MIT
 ---
 
-# Payment Terms Chooser
+# Choose Payment Terms for Invoices (Net 30, Deposits, Late Fees)
 
 Payment terms decide when cash arrives. They are agreed before the work, written in the contract or accepted quote, and then repeated on each invoice. A late fee printed on an invoice the client never agreed to is often unenforceable and mostly annoys people. This skill helps the user choose terms, word them plainly and put them in the right document.
 
@@ -36,7 +36,7 @@ Always turn "Net X" into a real date on the invoice. "Due 17 March 2026" is clea
 - **Match terms to the seller's cash needs, not to habit.** If the seller pays a subcontractor in 14 days, client terms of 30 days mean the seller funds the gap.
 - **Large clients set their own terms.** Many have a fixed payables cycle and onboarding forms. Ask the client for their supplier process before agreeing, and price longer terms in.
 - **Deposits filter risk.** For a new client or custom work, a deposit before starting is normal in many trades. The share is a business choice; do not quote an industry standard as fact.
-- **Early payment discounts are expensive.** Work out the yearly cost before offering one: `discount / (1 - discount) x 365 / days_earlier`. For a hypothetical 2% off to be paid 20 days sooner, that is 0.02 / 0.98 x 365 / 20, about 37% a year. Show the user this number and compare it with what borrowing would cost them.
+- **Early payment discounts are expensive.** Work out the yearly cost before offering one: `discount / (1 - discount) x 365 / days_earlier`. For a hypothetical 2% off to be paid 20 days sooner, that is 0.02 / 0.98 x 365 / 20, about 37% a year. This is the term often written "2/10 net 30": 2% off if paid within 10 days, otherwise the full amount within 30 days. Show the user this number and compare it with what borrowing would cost them.
 - **Late fees need agreement and legal basis.** Put them in the contract the client signs. Some countries give sellers a statutory right to interest on late business payments; others cap fees or restrict them for consumers. Ask the user to check, and suggest a lawyer or accountant for large contracts.
 - **Name the accepted methods.** Bank transfer, card, local payment apps. If card fees are passed on, check that local rules allow surcharging.
 

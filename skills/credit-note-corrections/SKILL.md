@@ -1,10 +1,10 @@
 ---
 name: credit-note-corrections
-description: Fixes an invoice that was already sent, using a credit note and, where needed, a new invoice, so the numbers, tax and books stay consistent. Covers wrong amounts, wrong client details, cancelled work, refunds, discounts after the fact and duplicate invoices. Use when someone says "I sent the wrong invoice", "how do I cancel an invoice", "credit note", "client was overcharged", "need to change an invoice I already sent" or "duplicate invoice".
+description: Fixes an invoice that was already sent, using a credit note and, where needed, a new invoice, so the numbers, tax and books stay consistent. Covers wrong amounts, wrong client details, cancelled work, refunds, discounts after the fact and duplicate invoices. Use when someone says "I sent the wrong invoice", "how do I cancel an invoice", "what is a credit note", "credit note template", "client was overcharged", "need to change an invoice I already sent" or "duplicate invoice".
 license: MIT
 ---
 
-# Credit Note Corrections
+# Credit Notes to Correct or Cancel a Sent Invoice
 
 Once an invoice has been issued, the safe rule is: do not edit it and do not delete it. Many tax systems treat an issued invoice as a record, and the client may already have booked it. A credit note reverses all or part of it with its own number and date, and a new invoice replaces it if needed. Both sides then have a paper trail that adds up. Local rules on corrections differ, so the user should check their tax authority's guidance or ask their accountant.
 
@@ -14,7 +14,7 @@ Once an invoice has been issued, the safe rule is: do not edit it and do not del
 | --- | --- |
 | Invoice not yet sent or issued | Edit or void the draft; no credit note needed |
 | Wrong amount, too high | Partial credit note for the difference, or full credit and reissue |
-| Wrong amount, too low | A new invoice for the difference, referencing the original |
+| Wrong amount, too low | A new invoice for the difference, referencing the original (some places call this a debit note) |
 | Wrong client entity or tax number | Full credit note, then a new invoice to the right entity |
 | Typo in a description, amounts right | Ask the user and accountant; some places allow a correcting note, others want credit and reissue |
 | Work cancelled or goods returned | Credit note for the cancelled part |

@@ -1,10 +1,10 @@
 ---
 name: statement-of-account
-description: Produces a customer statement of account that lists every invoice, credit note and payment for one client over a period, with an opening balance, a running balance and an aging line, so the client can reconcile it against their own records. Use when someone asks "send a statement to my client", "statement of account template", "customer statement", "client wants a list of what they owe", "account summary for a customer" or needs to agree balances at year end.
+description: Produces a customer statement of account that lists every invoice, credit note and payment for one client over a period, with an opening balance, a running balance and an aging line, so the client can reconcile it against their own records. Use when someone asks "send a statement to my client", "statement of account template", "customer statement", "client wants a list of what they owe", "account summary for a customer", "balance confirmation" or needs to agree balances at year end.
 license: MIT
 ---
 
-# Statement of Account
+# Customer Statement of Account
 
 An invoice asks for one payment. A statement shows the whole relationship: what was billed, what was credited, what was paid, and what is still open. Clients with many invoices find it far easier to pay from a statement, and their accounts team can tick it off against their own ledger. A statement is not a new demand for money and does not replace the invoices. This skill builds one that ties out.
 

@@ -1,10 +1,10 @@
 ---
 name: retainer-recurring-invoicing
-description: Sets up monthly or other recurring invoices for retainers, subscriptions and support plans, including billing in advance or arrears, proration for partial months, unused hours, overage, price changes and pausing or ending the plan. Use when someone asks "how do I invoice a monthly retainer", "recurring invoice", "bill for a partial month", "prorate an invoice", "what about unused retainer hours" or "how do I raise my retainer price".
+description: Sets up monthly or other recurring invoices for retainers, subscriptions and support plans, including billing in advance or arrears, proration for partial months, unused hours, overage, price changes and pausing or ending the plan. Use when someone asks "how do I invoice a monthly retainer", "recurring invoice", "bill for a partial month", "how to prorate an invoice", "what about unused retainer hours" or "how do I raise my retainer price".
 license: MIT
 ---
 
-# Retainer and Recurring Invoicing
+# Retainer and Recurring Invoicing With Proration
 
 Recurring work fails at the edges: the first partial month, hours that roll over or do not, extra work beyond the plan, and the month the price changes. Each of those needs a rule agreed in advance. This skill writes those rules down, sets up the recurring invoice and handles the odd months.
 

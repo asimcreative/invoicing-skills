@@ -1,10 +1,10 @@
 ---
 name: payment-redirection-fraud-check
-description: Protects a business and its clients from invoice fraud where someone fakes a change of bank details or sends a lookalike invoice, with a safe process for changing your own bank details, warning text for invoices, checks for suspicious payment requests and the first steps if money went to the wrong account. Use when someone asks "client got an email saying our bank details changed", "fake invoice scam", "how to safely change bank details on invoices", "supplier changed account number" or "we paid a fraudulent invoice".
+description: Protects a business and its clients from invoice fraud where someone fakes a change of bank details or sends a lookalike invoice, with a safe process for changing your own bank details, warning text for invoices, checks for suspicious payment requests and the first steps if money went to the wrong account. Use when someone asks "client got an email saying our bank details changed", "fake invoice scam", "invoice fraud", "business email compromise", "how to safely change bank details on invoices", "supplier changed account number" or "we paid a fraudulent invoice".
 license: MIT
 ---
 
-# Payment Redirection Fraud Check
+# Invoice Fraud and Fake Bank Detail Change Check
 
 In this fraud, a criminal sends an email that looks like it comes from a real seller, often from a hacked mailbox or a lookalike address, saying the bank details have changed. The client pays the new account, and the money is gone. The real seller is still unpaid, and both sides lose trust. The defence is a simple rule both sides follow: bank details are never changed on the strength of an email alone. This skill sets up that rule, checks suspicious requests and lists first steps if it already happened. It is purely defensive.
 
@@ -27,7 +27,7 @@ When the user really does change bank account:
 1. Tell each client by more than one channel: email plus a phone call, or a letter on official paper.
 2. Ask them to confirm the change by calling the known number, not by replying to the email.
 3. Keep the old account open for a while if possible, so payments in transit are not lost.
-4. Send a small test payment request, or ask the client to confirm the first payment arrived.
+4. For a large client, offer to receive a small test payment first, then confirm by phone that it arrived before they send the full amount. Otherwise confirm the first payment to the new account by phone.
 5. Record the date each client confirmed the new details.
 
 The agent may draft these messages but sends nothing without the user's approval.
@@ -45,7 +45,7 @@ When the user receives a request to pay a new account, or an invoice that looks 
 | Reply-to address differs from the sender | Replies go to the criminal |
 | Invoice for a job never ordered | Some fraud relies on busy payables teams |
 
-None of these alone proves fraud. Any of them is a reason to verify by phone, on a number the user already holds, before paying. A real supplier will not mind.
+None of these alone proves fraud. Any of them is a reason to verify by phone, on a number the user already holds, before paying. Never use the phone number, link or contact named in the suspicious message itself, because the criminal controls those. Some countries have a payee name check that warns when the account name does not match; ask the bank whether one applies, and treat a mismatch warning as a stop sign. A real supplier will not mind the call.
 
 ## If money has already gone to the wrong account
 

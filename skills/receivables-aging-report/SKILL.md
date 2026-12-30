@@ -1,10 +1,10 @@
 ---
 name: receivables-aging-report
-description: Builds and reads an accounts receivable list with aging buckets, shows who owes what and for how long, works out days sales outstanding, and turns the list into a weekly chasing plan. Use when someone asks "who owes me money", "accounts receivable aging", "AR aging report", "receivables list in a spreadsheet", "how much is overdue", "DSO" or wants to track unpaid invoices.
+description: Builds and reads an accounts receivable list with aging buckets, shows who owes what and for how long, works out days sales outstanding, and turns the list into a weekly chasing plan. Use when someone asks "who owes me money", "accounts receivable aging report", "AR aging template", "receivables list in a spreadsheet", "how much is overdue", "how to calculate DSO" or wants to track unpaid invoices.
 license: MIT
 ---
 
-# Receivables Aging Report
+# Accounts Receivable Aging Report and DSO
 
 A receivables list answers three questions: who owes money, how much, and how late. Grouping the open amounts by age shows where cash is stuck and which clients need a call this week. This skill builds the list from invoices and payments, checks it adds up, and turns it into actions.
 

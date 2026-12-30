@@ -1,10 +1,10 @@
 ---
 name: invoice-writer
-description: Builds a clear, complete invoice from the job details, with the right seller and buyer details, a unique number, dates, line items a client can check, tax shown correctly and payment instructions that leave no room for doubt. Use when someone says "make an invoice", "invoice template", "what should an invoice include", "bill my client", "create a bill for this job" or pastes work details and wants an invoice ready to send.
+description: Builds a clear, complete invoice from the job details, with the right seller and buyer details, a unique number, dates, line items a client can check, tax shown correctly and payment instructions that leave no room for doubt. Use when someone says "make an invoice", "create an invoice for a client", "invoice template", "invoice example for freelancers", "what should an invoice include", "bill my client" or pastes work details and wants an invoice ready to send.
 license: MIT
 ---
 
-# Invoice Writer
+# Invoice Writer for a Complete, Payable Invoice
 
 An invoice is a request for money and, in many countries, a tax record. A clear one gets paid faster because the person who approves it can check every line without writing back. This skill turns the job details into an invoice that a client's accounts team can approve on first read. The agent drafts the invoice. It does not send it, and it does not decide tax treatment on its own.
 
@@ -65,12 +65,12 @@ PO: 7781-A
 1  Logo design, final files in SVG and PNG (fixed fee per quote Q-118)   1  x 600.00 =  600.00
 2  Brand guide, 12 pages, delivered 28 Feb                                8 h x 35.00 =  280.00
                                                                          Subtotal      880.00
-                                                                         Tax           0.00 (seller not registered for sales tax)
+                                                                         No tax charged: seller not registered for sales tax
                                                                          Total due     880.00 USD
 Pay by bank transfer to: account name, account number, bank. Reference: INV-2026-0042
 ```
 
-The wording for "no tax charged" is not free text in every country. Some require a set phrase or a legal reference. Ask the user to check theirs.
+The wording for "no tax charged" is not free text in every country. Some require a set phrase or a legal reference. Avoid a line that reads "Tax 0.00" or "VAT 0%" when the seller is not registered: it can look like a zero-rated sale, which is a different thing. Ask the user to check the wording for their country.
 
 ## Common mistakes
 

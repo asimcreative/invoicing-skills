@@ -1,10 +1,10 @@
 ---
 name: invoice-dispute-resolution
-description: Handles a client who questions or refuses part of an invoice, by finding out the exact objection, checking it against the contract and the evidence, separating the disputed amount from the part that should be paid now, and drafting a calm reply and a settlement in writing. Use when someone says "client disputes my invoice", "client says the invoice is too high", "client refuses to pay for extra work", "partial payment because they are unhappy" or "how to respond to an invoice complaint".
+description: "Handles a client who questions or refuses part of an invoice: pins down the exact objection, checks it against the contract and evidence, separates the disputed amount from the part to pay now, and drafts a calm reply and a written settlement. Use when someone says \"client disputes my invoice\", \"client says the invoice is too high\", \"client refuses to pay for extra work\", \"partial payment because they are unhappy\", \"invoice dispute letter\" or \"how to respond to an invoice complaint\"."
 license: MIT
 ---
 
-# Invoice Dispute Resolution
+# Invoice Dispute Resolution When a Client Disputes an Invoice
 
 A dispute is different from a late payment. The client is saying the amount or the work is wrong, and reminders will only harden their position. The quickest route to cash is to pin down exactly what is disputed, get the rest paid, and settle the disputed part on the facts. This skill runs that process and drafts the messages. The agent never agrees a discount, writes off an amount or issues a credit without the user's decision.
 

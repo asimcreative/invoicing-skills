@@ -1,10 +1,10 @@
 ---
 name: overdue-invoice-escalation
-description: Guides what to do when reminders have failed and an invoice is well overdue, from a direct call and a payment plan to pausing work, late charges allowed by the contract or law, a formal demand letter and the choice between collections, small claims and writing it off. Use when someone says "client won't pay", "invoice 60 days overdue", "final demand letter", "should I use a debt collector", "small claims for unpaid invoice" or "client is ignoring my invoices".
+description: Guides what to do when reminders have failed and an invoice is well overdue, from a direct call and a payment plan to pausing work, late charges allowed by the contract or law, a formal demand letter and the choice between collections, small claims and writing it off. Use when someone says "client won't pay", "invoice 60 days overdue", "final demand letter for unpaid invoice", "letter before action", "should I use a debt collector", "small claims for unpaid invoice" or "client is ignoring my invoices".
 license: MIT
 ---
 
-# Overdue Invoice Escalation
+# Overdue Invoice Escalation When a Client Will Not Pay
 
 When polite reminders stop working, the aim is still to get paid and, where possible, keep the client. Each step costs more time, money or goodwill than the one before, so take them in order and only as far as the amount justifies. Debt recovery law differs a lot between countries and between business and consumer debts. The agent helps plan and draft; it tells the user when to get a lawyer, and it never threatens action the user has not decided on.
 
