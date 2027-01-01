@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/invoicing-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 > **Note:** These skills are for education and process. They are not legal, tax or accounting advice. Invoice, tax and debt recovery rules differ by country and change over time, so check the official source and confirm with a qualified accountant or lawyer where it matters.
 
 ## Install
